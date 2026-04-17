@@ -32,7 +32,7 @@
             password: ${{ secrets.DOCKERHUB_TOKEN }}
 
         - name: Build Docker Image
-          run: docker build -t priyankgupta62/springbootca2-app:latest .
+          run: docker build -t priyankgupta62/springboot-appca2:latest .
 
         - name: Push Docker Image
           run: docker push priyankgupta62/springboot-appca2:latest
